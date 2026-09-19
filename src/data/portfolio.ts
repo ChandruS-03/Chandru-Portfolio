@@ -60,7 +60,7 @@ export interface EducationItem {
   degree: string;
   institution: string;
   period: string;
-  grade: string;
+  grade?: string;
   url?: string;
 }
 
@@ -209,28 +209,20 @@ export const portfolioData = {
       badge: "95% Accuracy · DE Optimized",
     },
     {
-      id: "predictive-classifier",
-      title: "Predictive Diagnostic Classifier",
-      type: "Data Science & Diagnostics",
+      id: "portfolio-showcase",
+      title: "Personal Portfolio & Solution Showcase Platform",
+      type: "Web Engineering & Solution Architecture",
       description:
-        "Built and evaluated a Logistic Regression model for structured health diagnostic benchmarks with extensive ROC and feature importance analysis.",
+        "Architected and built a high-performance modern personal portfolio and interactive digital showcase with Next.js 16, TypeScript, dynamic tokenized themes, and responsive design systems.",
       keyContribution:
-        "Engineered diagnostic classification pipelines with benchmark evaluation against medical dataset criteria.",
-      tags: ["Data Science", "Python", "Logistic Regression", "ROC Analysis", "Diagnostics"],
-      image: "/classifier-project.jpg",
-      badge: "Healthcare Benchmarks",
-    },
-    {
-      id: "financial-pipeline",
-      title: "Financial Data Preprocessing Pipeline",
-      type: "Data Engineering & Preprocessing",
-      description:
-        "Designed automated missing-value imputation, normalization, and feature scaling pipelines in Python for financial data prediction.",
-      keyContribution:
-        "Engineered robust end-to-end data preprocessing pipelines improving downstream model convergence by 25%.",
-      tags: ["Data Engineering", "Python", "Imputation", "Feature Scaling", "Pipelines"],
-      image: "/convot.jpg",
-      badge: "Production Pipeline",
+        "Designed and implemented an interactive, multi-themed portfolio platform with accessible component architecture, integrated research citations, and media production showcases.",
+      architecture:
+        "Built with Next.js 16 (Turbopack), React 19, TypeScript, and custom CSS design tokens with full responsive mobile-first optimization.",
+      tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Solution Strategy", "UI/UX Architecture"],
+      image: "/portfolio-showcase.jpg",
+      liveUrl: "#about",
+      githubUrl: "https://github.com/ChandruS-03/Chandru-Portfolio",
+      badge: "Production Web Platform",
     },
   ] as ProjectItem[],
 
@@ -266,11 +258,7 @@ export const portfolioData = {
       "The International Journal Of Analytical And Experimental Modal Analysis (IJAEMA), Volume XVI, Issue III, March 2024",
     publicationDate: "March 2024",
     authors: [
-      "Mrs. S. Sasikala ME",
       "Chandru S",
-      "Janarthanan S",
-      "Ashiq S A",
-      "Bhuvaneswaran S",
     ],
     researchFocus:
       "Explored multi-modal machine learning architectures (SVM, Random Forests, Deep Learning) to reduce clinical subjectivity in early Parkinson’s detection.",
@@ -329,19 +317,16 @@ export const portfolioData = {
       degree: "B.E. in Computer Science and Engineering",
       institution: "R P Sarathy Institute of Technology",
       period: "2021 – 2025",
-      grade: "8.49 CGPA",
     },
     {
       degree: "Higher Secondary Certificate (HSC)",
       institution: "SSRM Higher Secondary School",
       period: "2019 – 2021",
-      grade: "91.5%",
     },
     {
       degree: "Secondary School Leaving Certificate (SSLC)",
       institution: "Little Flower Matriculation School",
       period: "2018 – 2019",
-      grade: "90.2%",
     },
   ] as EducationItem[],
 

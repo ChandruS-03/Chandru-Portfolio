@@ -33,9 +33,11 @@ export default function Credentials() {
                   <h3 className="text-base sm:text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
                     {item.degree}
                   </h3>
-                  <span className="bg-blue-500/15 text-blue-400 text-xs px-2.5 py-1 rounded-full border border-blue-500/30 font-semibold shrink-0">
-                    {item.grade}
-                  </span>
+                  {item.grade && (
+                    <span className="bg-blue-500/15 text-blue-400 text-xs px-2.5 py-1 rounded-full border border-blue-500/30 font-semibold shrink-0">
+                      {item.grade}
+                    </span>
+                  )}
                 </div>
 
                 <div className="flex items-center gap-2 text-[var(--text-primary)]/80 text-sm mb-2 font-medium">

@@ -47,7 +47,9 @@ export default function Research() {
             <div className="flex items-start gap-2.5 text-xs text-[var(--text-secondary)]">
               <Users className="w-4 h-4 text-purple-400 shrink-0 mt-0.5" />
               <span>
-                <strong className="text-[var(--text-primary)]">Authors: </strong>
+                <strong className="text-[var(--text-primary)]">
+                  {paper.authors.length > 1 ? "Authors: " : "Author: "}
+                </strong>
                 {paper.authors.join(", ")}
               </span>
             </div>

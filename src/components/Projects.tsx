@@ -11,12 +11,18 @@ export default function Projects() {
           Projects & Live Demos
         </h2>
         <p className="text-[var(--text-secondary)] text-base sm:text-lg max-w-xl mx-auto font-normal">
-          Applied machine learning systems, data engineering pipelines, and diagnostic tools.
+          Applied machine learning systems, interactive web platforms, and solution architectures.
         </p>
       </div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <div
+        className={`grid grid-cols-1 ${
+          portfolioData.projects.length === 2
+            ? "md:grid-cols-2 max-w-5xl mx-auto"
+            : "md:grid-cols-2 lg:grid-cols-3"
+        } gap-6 sm:gap-8`}
+      >
         {portfolioData.projects.map((project: ProjectItem) => (
           <div
             key={project.id}
@@ -81,11 +87,21 @@ export default function Projects() {
               {project.liveUrl ? (
                 <a
                   href={project.liveUrl}
+                  target={project.liveUrl.startsWith("http") ? "_blank" : undefined}
+                  rel={project.liveUrl.startsWith("http") ? "noopener noreferrer" : undefined}
+                  className="theme-btn-primary px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-1.5 active:scale-95 shadow-sm cursor-pointer"
+                >
+                  <span>{project.id === "portfolio-showcase" ? "Explore Portfolio" : "Launch Live Demo"}</span>
+                  <ExternalLink className="w-3.5 h-3.5 stroke-[2.5]" />
+                </a>
+              ) : project.githubUrl ? (
+                <a
+                  href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="theme-btn-primary px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-1.5 active:scale-95 shadow-sm cursor-pointer"
                 >
-                  <span>Launch Live Demo</span>
+                  <span>View on GitHub</span>
                   <ExternalLink className="w-3.5 h-3.5 stroke-[2.5]" />
                 </a>
               ) : (
@@ -94,17 +110,27 @@ export default function Projects() {
                 </div>
               )}
 
-              {project.liveUrl && (
+              {project.githubUrl ? (
                 <a
-                  href={project.liveUrl}
+                  href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 underline underline-offset-4"
+                >
+                  <span>GitHub</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              ) : project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target={project.liveUrl.startsWith("http") ? "_blank" : undefined}
+                  rel={project.liveUrl.startsWith("http") ? "noopener noreferrer" : undefined}
                   className="text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 underline underline-offset-4"
                 >
                   <span>Visit App</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
-              )}
+              ) : null}
             </div>
           </div>
         ))}
