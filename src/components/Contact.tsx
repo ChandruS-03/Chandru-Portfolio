@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { Mail, MapPin, Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 import { LinkedinIcon } from "@/components/Icons";
 import { portfolioData } from "@/data/portfolio";
 
@@ -82,7 +82,7 @@ export default function Contact() {
               Direct Contact
             </h3>
             <p className="text-[var(--text-secondary)] text-sm leading-relaxed mb-6 font-normal">
-              Feel free to reach out directly via email, phone, or LinkedIn for business inquiries, strategy discussions, or technical opportunities.
+              Feel free to reach out directly via email or LinkedIn for business inquiries, strategy discussions, or technical opportunities.
             </p>
 
             <div className="space-y-4">
@@ -98,22 +98,6 @@ export default function Contact() {
                   <div className="text-xs text-[var(--text-muted)] font-medium">Email</div>
                   <div className="text-sm font-semibold text-[var(--text-primary)]">
                     {portfolioData.personal.email}
-                  </div>
-                </div>
-              </a>
-
-              {/* Phone */}
-              <a
-                href={`tel:${portfolioData.personal.phone.replace(/[^0-9+]/g, "")}`}
-                className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[var(--bg-badge)] border border-[var(--border-badge)] hover:border-emerald-500/40 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-all group"
-              >
-                <div className="p-2.5 rounded-lg bg-emerald-500/15 text-emerald-400 group-hover:scale-110 transition-transform">
-                  <Phone className="w-5 h-5" />
-                </div>
-                <div>
-                  <div className="text-xs text-[var(--text-muted)] font-medium">Phone</div>
-                  <div className="text-sm font-semibold text-[var(--text-primary)]">
-                    {portfolioData.personal.phone}
                   </div>
                 </div>
               </a>

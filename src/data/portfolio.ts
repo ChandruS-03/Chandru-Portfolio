@@ -81,7 +81,6 @@ export const portfolioData = {
     valueTagline: "Bridging technical systems with business, campaign, and digital strategy.",
     avatarUrl: "/chandru-avatar.jpg",
     email: "chandrus1909@gmail.com",
-    phone: "(+91) 9360199072",
     location: "Salem & Bengaluru, India",
     linkedin: "https://linkedin.com",
     linkedinName: "Chandru S",

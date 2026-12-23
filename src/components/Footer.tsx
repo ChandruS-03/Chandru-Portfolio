@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import { LinkedinIcon } from "@/components/Icons";
 import { portfolioData } from "@/data/portfolio";
 
@@ -45,13 +45,6 @@ export default function Footer() {
             className="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
           >
             <Mail className="w-4 h-4" />
-          </a>
-          <a
-            href={`tel:${portfolioData.personal.phone.replace(/[^0-9+]/g, "")}`}
-            aria-label="Phone"
-            className="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-          >
-            <Phone className="w-4 h-4" />
           </a>
           <a
             href={portfolioData.personal.linkedin}
