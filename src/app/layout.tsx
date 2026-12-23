@@ -4,6 +4,7 @@ import "./globals.css";
 import { portfolioData } from "@/data/portfolio";
 import { ResumeModalProvider } from "@/context/ResumeModalContext";
 import ResumeFAB from "@/components/ResumeFAB";
+import CustomCursor from "@/components/CustomCursor";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -51,6 +52,7 @@ export default function RootLayout({
         <ResumeModalProvider>
           {children}
           <ResumeFAB />
+          <CustomCursor />
         </ResumeModalProvider>
       </body>
     </html>
